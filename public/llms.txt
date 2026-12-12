@@ -25,6 +25,7 @@ privacidad individual.
 - [Inicio](https://muud.app/es): qué es MUUD, cómo funciona y testimonios.
 - [MUUD para Colegios](https://muud.app/es/colegios): bienestar socioemocional y convivencia escolar para comunidades educativas.
 - [MUUD para Empresas](https://muud.app/es/empresas): bienestar emocional, clima y liderazgo para equipos de trabajo.
+- [MÜUD Health](https://muud.app/en/salud): visibilidad entre sesiones para clínicas de salud conductual que atienden adolescentes en EE. UU. (check-ins diarios, alertas y seguimiento; piloto de 90 días).
 - [Blog](https://muud.app/es/blog): opinión sobre violencia escolar, salud mental y políticas educativas en Chile, por Rodrigo Torres, cofundador de MUUD.
 
 ## Idiomas

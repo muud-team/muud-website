@@ -6,14 +6,14 @@ import NewTabHint from './NewTabHint';
 import CookiePreferencesButton from './CookiePreferencesButton';
 
 interface FooterProps {
-  variant?: "general" | "colegios" | "empresas";
+  variant?: "general" | "colegios" | "empresas" | "salud";
 }
 
 export default function Footer({ variant = "general" }: FooterProps) {
   const t = useTranslations('footer');
   const locale = useLocale();
 
-  const description = variant === "empresas"
+  const description = variant === "empresas" || variant === "salud"
     ? t('descriptionBusiness')
     : t('description');
 
@@ -46,12 +46,13 @@ export default function Footer({ variant = "general" }: FooterProps) {
             <h2 id="foot-solutions">{t('solutionsTitle')}</h2>
             <Link href="/colegios">{t('forSchools')}</Link>
             <Link href="/empresas">{t('forBusiness')}</Link>
+            <Link href="/salud">{t('forHealth')}</Link>
             <Link href="/">{t('home')}</Link>
             {variant === "colegios" || variant === "general" ? (
               <a href="https://school.muud.app/welcome" target="_blank" rel="noopener noreferrer">{t('schoolLogin')}<NewTabHint /></a>
-            ) : (
+            ) : variant === "empresas" ? (
               <a href="https://business.muud.app" target="_blank" rel="noopener noreferrer">{t('businessLogin')}<NewTabHint /></a>
-            )}
+            ) : null}
           </nav>
           <nav className="foot-col" aria-labelledby="foot-legal">
             <h2 id="foot-legal">{t('legalTitle')}</h2>

@@ -7,7 +7,7 @@ import { Link } from "@/i18n/routing";
 const API_BASE = "https://back.muud.app/api";
 
 interface ContactFormProps {
-  variant?: "schools" | "business" | "general";
+  variant?: "schools" | "business" | "health" | "general";
 }
 
 type FieldName = "nombre" | "org" | "email";
@@ -61,7 +61,9 @@ export default function ContactForm({ variant = "general" }: ContactFormProps) {
       email: data.get("email") as string,
       role: data.get("rol") as string,
       message: data.get("msg") as string,
-      variant,
+      // The contact API only accepts schools, business and general; clinic
+      // leads stay identifiable by their organization and role.
+      variant: variant === "health" ? "general" : variant,
       locale,
     };
 
@@ -109,24 +111,34 @@ export default function ContactForm({ variant = "general" }: ContactFormProps) {
     ? t("orgLabelSchool")
     : variant === "business"
     ? t("orgLabel")
+    : variant === "health"
+    ? t("orgLabelHealth")
     : t("orgLabelGeneral");
 
   const secondFieldPlaceholder = variant === "schools"
     ? t("orgPlaceholderSchool")
+    : variant === "health"
+    ? t("orgPlaceholderHealth")
     : t("orgPlaceholder");
 
   const emailPlaceholder = variant === "schools"
     ? t("emailPlaceholderSchool")
+    : variant === "health"
+    ? t("emailPlaceholderHealth")
     : t("emailPlaceholder");
 
   const messagePlaceholder = variant === "schools"
     ? t("messagePlaceholderSchool")
+    : variant === "health"
+    ? t("messagePlaceholderHealth")
     : t("messagePlaceholder");
 
   const roles = variant === "schools"
     ? t.raw("rolesSchool")
     : variant === "business"
     ? t.raw("rolesBusiness")
+    : variant === "health"
+    ? t.raw("rolesHealth")
     : t.raw("rolesGeneral");
 
   if (submitted) {
@@ -174,7 +186,7 @@ export default function ContactForm({ variant = "general" }: ContactFormProps) {
       <div className="field">
         <label htmlFor="msg">{t("messageLabel")}</label>
         <textarea id="msg" name="msg" rows={3} placeholder={messagePlaceholder} aria-describedby="msg-note" />
-        <p id="msg-note" className="field-note">{t("healthNote")}</p>
+        <p id="msg-note" className="field-note">{t(variant === "health" ? "healthNoteClinic" : "healthNote")}</p>
       </div>
       {error && <p className="form-error" role="alert">{error}</p>}
       <button type="submit" className="btn btn-primary" aria-disabled={loading}>
