@@ -13,12 +13,15 @@ type Route = {
   path: string;
   changeFrequency: MetadataRoute.Sitemap[number]['changeFrequency'];
   priority: number;
+  /** Overrides CONTENT_LAST_MODIFIED for pages whose copy changed on another date. */
+  lastModified?: string;
 };
 
 const ROUTES: Route[] = [
   { path: '', changeFrequency: 'monthly', priority: 1.0 },
   { path: 'colegios', changeFrequency: 'monthly', priority: 0.9 },
   { path: 'empresas', changeFrequency: 'monthly', priority: 0.9 },
+  { path: 'salud', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-12-12' },
   { path: 'blog', changeFrequency: 'weekly', priority: 0.7 },
   { path: 'accesibilidad', changeFrequency: 'yearly', priority: 0.3 },
 ];
@@ -34,7 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const mainPages = ROUTES.flatMap((route) =>
     locales.map((locale) => ({
       url: localizedUrl(locale, route.path),
-      lastModified: new Date(CONTENT_LAST_MODIFIED),
+      lastModified: new Date(route.lastModified ?? CONTENT_LAST_MODIFIED),
       changeFrequency: route.changeFrequency,
       priority: route.priority,
       alternates: { languages: languagesFor(route.path) },

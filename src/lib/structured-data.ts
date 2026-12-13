@@ -145,6 +145,10 @@ export function serviceSchema({
   serviceType,
   description,
   audienceType,
+  areaServed = [
+    { "@type": "Country", name: "Chile" },
+    { "@type": "Place", name: "Latinoamérica" },
+  ],
 }: {
   locale: string;
   path: string;
@@ -152,6 +156,7 @@ export function serviceSchema({
   serviceType: string;
   description: string;
   audienceType: string;
+  areaServed?: { "@type": "Country" | "Place"; name: string }[];
 }) {
   const url = localizedUrl(locale, path);
   return {
@@ -162,10 +167,7 @@ export function serviceSchema({
     description,
     url,
     provider: { "@id": ORG_ID },
-    areaServed: [
-      { "@type": "Country", name: "Chile" },
-      { "@type": "Place", name: "Latinoamérica" },
-    ],
+    areaServed,
     audience: { "@type": "Audience", audienceType },
     availableChannel: {
       "@type": "ServiceChannel",

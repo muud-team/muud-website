@@ -23,6 +23,7 @@
     "solutionsTitle": "Solutions",
     "forSchools": "For schools",
     "forBusiness": "For business",
+    "forHealth": "For clinics",
     "home": "Home",
     "schoolLogin": "School access",
     "businessLogin": "Business access",
@@ -557,6 +558,330 @@
       "downloadPlayStore": "Get it on Google Play"
     }
   },
+  "health": {
+    "navLinks": {
+      "challenge": "The challenge",
+      "howItWorks": "How it works",
+      "pilot": "Pilot",
+      "contact": "Contact"
+    },
+    "hero": {
+      "eyebrow": "MÜUD Health",
+      "title": "Wellbeing doesn't pause between",
+      "highlight": "sessions.",
+      "subtitle": "Between-session visibility for adolescent care",
+      "scheduleDemo": "Schedule a demo",
+      "seeHowItWorks": "See how it works",
+      "imageAlt": "Illustration of a teenage girl sitting by the window at home, phone in hand, lost in thought"
+    },
+    "context": {
+      "title": "Therapy happens 1 hour a week.",
+      "highlight": "Life happens in the other 167.",
+      "imageAlt": "Four moments in a teenager's week: in bed with her phone, at dinner with her family, waiting for the bus and laughing with friends",
+      "banner": "The adolescent lives all of this. The session only sees part of it.",
+      "facts": [
+        {
+          "value": "1 hour",
+          "label": "a week in session, for an adolescent in weekly therapy"
+        },
+        {
+          "value": "167 hours",
+          "label": "a week of everyday life, where most changes start"
+        },
+        {
+          "value": "40%",
+          "label": "of U.S. high school students felt persistent sadness or hopelessness"
+        }
+      ],
+      "source": "Source: CDC, Youth Risk Behavior Survey 2023 (U.S. high school students, past 12 months). Hours based on one 60-minute weekly session."
+    },
+    "today": {
+      "title": "How does it work today",
+      "highlight": "in your clinic?",
+      "questionsLabel": "Four questions to start:",
+      "questions": [
+        {
+          "label": "Detect",
+          "text": "how do you spot changes?"
+        },
+        {
+          "label": "Understand",
+          "text": "what changed, and when?"
+        },
+        {
+          "label": "Act",
+          "text": "who needs you first?"
+        },
+        {
+          "label": "Follow up",
+          "text": "is it getting better?"
+        }
+      ],
+      "listenLabel": "First, listen:",
+      "listenText": "What's working and what isn't?",
+      "imageAlt": "Illustration of a clinical team talking around a table"
+    },
+    "gaps": {
+      "title": "Where is",
+      "highlight": "visibility lost?",
+      "items": [
+        {
+          "title": "We don't know",
+          "text": "what happens between sessions."
+        },
+        {
+          "title": "We find out late",
+          "text": "when it finally shows up in session."
+        },
+        {
+          "title": "Full caseloads",
+          "text": "no time to check on everyone."
+        },
+        {
+          "title": "Memory is limited",
+          "text": "teens forget or don't share."
+        }
+      ],
+      "promptTitle": "Which one best reflects your reality?",
+      "promptText": "Pick one and we'll start there.",
+      "promptCta": "Tell us yours"
+    },
+    "cost": {
+      "title": "When we see it late,",
+      "highlight": "everyone pays the price.",
+      "items": [
+        {
+          "who": "Adolescent",
+          "effect": "help comes later"
+        },
+        {
+          "who": "Therapist",
+          "effect": "reactive sessions"
+        },
+        {
+          "who": "Family",
+          "effect": "more uncertainty"
+        }
+      ],
+      "practice": {
+        "who": "Practice",
+        "effect": "less capacity to prevent"
+      },
+      "question": "If nothing changes in a year, what do you think would happen?",
+      "imageAlt": "Illustration of an overwhelmed therapist at a desk piled with patient files"
+    },
+    "ideal": {
+      "title": "What would it look like",
+      "highlight": "if you could see between sessions?",
+      "verbs": [
+        "Anticipate",
+        "See",
+        "Prioritize",
+        "Support",
+        "Follow up"
+      ],
+      "rows": [
+        {
+          "label": "Today",
+          "text": "Memory-based, late signals, reactive"
+        },
+        {
+          "label": "Ideal",
+          "text": "Everyday context, priority, earlier support"
+        },
+        {
+          "label": "What would make it worthwhile?",
+          "text": "That answer defines the pilot."
+        }
+      ],
+      "imageAlt": "Illustration of a therapist with a tablet listening to a teenage patient"
+    },
+    "solution": {
+      "title": "That's exactly what we built at MÜUD.",
+      "tagline": "Signal. Context. Support.",
+      "description": "MÜUD turns adolescents' everyday check-ins into context your clinical team can act on.",
+      "note": "We don't replace the clinician. We give you continuity between visits."
+    },
+    "flow": {
+      "title": "From signal",
+      "highlight": "to action.",
+      "steps": [
+        {
+          "title": "Adolescent",
+          "text": "Quick daily check-in and journal from their phone"
+        },
+        {
+          "title": "Patterns",
+          "text": "Check-ins organized over time"
+        },
+        {
+          "title": "Alerts",
+          "text": "The clinician sees changes worth a look"
+        },
+        {
+          "title": "Session",
+          "text": "Start the conversation with context"
+        },
+        {
+          "title": "Follow-up",
+          "text": "See how wellbeing evolves over time"
+        }
+      ]
+    },
+    "demo": {
+      "title": "Let's see what it looks like",
+      "highlight": "in your clinic's day-to-day.",
+      "label": "Demo walkthrough",
+      "items": [
+        {
+          "title": "Adolescent",
+          "text": "their check-in"
+        },
+        {
+          "title": "Dashboard",
+          "text": "how patients are doing"
+        },
+        {
+          "title": "Alerts",
+          "text": "where to look first"
+        },
+        {
+          "title": "Follow-up",
+          "text": "how it's evolving"
+        }
+      ],
+      "note": "Only reflects what adolescents share · English and Spanish",
+      "cta": "Schedule a demo"
+    },
+    "difference": {
+      "title": "It's not another app.",
+      "highlight": "It's earlier context.",
+      "notLabel": "MÜUD is not:",
+      "notItems": [
+        "a diagnosis",
+        "a crisis service",
+        "therapy"
+      ],
+      "decisions": "Clinical decisions stay with your team.",
+      "tableCaption": "Between visits, today and with MÜUD",
+      "colAspect": "Aspect",
+      "colToday": "Today",
+      "colWith": "With MÜUD",
+      "rows": [
+        {
+          "aspect": "Between visits",
+          "today": "Unknown",
+          "with": "Daily check-ins"
+        },
+        {
+          "aspect": "Changes",
+          "today": "Seen late",
+          "with": "Earlier signals"
+        },
+        {
+          "aspect": "Sessions",
+          "today": "Start from zero",
+          "with": "Start with context"
+        },
+        {
+          "aspect": "Follow-up",
+          "today": "At next visit",
+          "with": "Visible progress"
+        },
+        {
+          "aspect": "Decisions",
+          "today": "Recall only",
+          "with": "Judgment plus context"
+        }
+      ]
+    },
+    "billing": {
+      "title": "Can it pay for itself?",
+      "highlight": "Between-session care can be billable.",
+      "items": [
+        {
+          "title": "Potentially eligible codes",
+          "text": "99484 (general BHI) · G0323 (behavioral care management) · 99492 to 99494 if you run a collaborative care model"
+        },
+        {
+          "title": "Your practice bills. MÜUD doesn't.",
+          "text": "You license the software and bill the payer for eligible services. MÜUD takes no billing risk."
+        },
+        {
+          "title": "The pilot shows the numbers",
+          "text": "We track between-session care during the pilot so your billing team can evaluate it with real data."
+        }
+      ],
+      "disclaimer": "Eligibility depends on payer, provider type and documentation. Medicaid coverage varies by state. Not billing or legal advice.",
+      "imageAlt": "Illustration of a therapist and a colleague reviewing a growth chart on a tablet"
+    },
+    "traction": {
+      "title": "MÜUD is already used",
+      "highlight": "in 7 countries.",
+      "stats": [
+        {
+          "value": "+20,000",
+          "label": "users"
+        },
+        {
+          "value": "7",
+          "label": "countries"
+        },
+        {
+          "value": "85%",
+          "label": "renewal rate"
+        },
+        {
+          "value": "+800",
+          "label": "early alerts"
+        }
+      ],
+      "compliance": "HIPAA, SOC 2 Type 2 and GDPR compliant.",
+      "adapted": "Now adapted for U.S. behavioral health providers.",
+      "countriesLabel": "Countries where MÜUD is used",
+      "countries": [
+        "Chile",
+        "Brazil",
+        "Mexico",
+        "Argentina",
+        "Costa Rica",
+        "Spain",
+        "Switzerland"
+      ]
+    },
+    "pilot": {
+      "title": "Start small. Measure.",
+      "highlight": "Scale.",
+      "steps": [
+        {
+          "title": "Pilot",
+          "text": "Up to 3 therapists and 30 adolescents"
+        },
+        {
+          "title": "Measure",
+          "text": "Engagement, signals and clinician feedback"
+        },
+        {
+          "title": "Scale",
+          "text": "More clinicians and patients on an annual plan"
+        }
+      ]
+    },
+    "cta": {
+      "title": "Does it make sense",
+      "highlight": "to explore?",
+      "subtitle": "A focused 90-day pilot. Clear success criteria.",
+      "includesLabel": "The pilot includes",
+      "includes": [
+        "Clinician dashboard",
+        "Alerts to your designated clinician",
+        "Onboarding for patients and families",
+        "Team training",
+        "Support throughout the pilot"
+      ],
+      "contactLabel": "Prefer email? Write to"
+    }
+  },
   "blog": {
     "hero": {
       "eyebrow": "MUUD Blog",
@@ -624,7 +949,19 @@
       "errorRequired": "This field is required.",
       "errorEmail": "Enter a valid email, for example name@domain.com.",
       "healthNote": "Please do not include health information or student data in this form.",
-      "privacyNote": "We handle this data as described in our <link>Privacy Policy</link>."
+      "privacyNote": "We handle this data as described in our <link>Privacy Policy</link>.",
+      "orgLabelHealth": "Clinic / Practice",
+      "orgPlaceholderHealth": "Clinic or practice name",
+      "emailPlaceholderHealth": "youremail@clinic.com",
+      "rolesHealth": [
+        "Clinical director",
+        "Therapist / Clinician",
+        "Practice manager",
+        "Billing / Operations",
+        "Other"
+      ],
+      "messagePlaceholderHealth": "We'd like to explore a pilot for our clinic…",
+      "healthNoteClinic": "Please do not include patient or health information in this form."
     }
   },
   "newsletter": {
@@ -702,6 +1039,13 @@
       "ogTitle": "MUUD for Business — Emotional wellbeing for your team",
       "ogDescription": "A space for each team member and aggregated data to lead with empathy."
     },
+    "health": {
+      "title": "MÜUD Health — Between-session visibility for adolescent care",
+      "description": "MÜUD Health turns adolescents' everyday check-ins into context your clinical team can act on: earlier signals, alerts and follow-up between therapy sessions.",
+      "ogTitle": "MÜUD Health — Between-session visibility for adolescent care",
+      "ogDescription": "Between-session visibility for adolescent care, built for U.S. behavioral health providers. Start with a focused 90-day pilot.",
+      "ogEyebrow": "Health"
+    },
     "blog": {
       "title": "Blog — MUUD | Opinion on education and school coexistence",
       "description": "Opinion articles on school violence, mental health, educational policies, and coexistence in Chile. By Rodrigo Torres, MUUD co-founder.",
@@ -753,6 +1097,12 @@
         "serviceType": "Emotional wellbeing platform for work teams",
         "description": "A personal space for every team member and aggregated climate and mood data so leaders and HR can step in on time, without exposing individuals.",
         "audience": "Companies, HR departments and team leaders"
+      },
+      "health": {
+        "name": "MÜUD Health",
+        "serviceType": "Between-session visibility platform for adolescent behavioral health care",
+        "description": "Daily check-ins and journaling for adolescents, organized into patterns, alerts and follow-up so clinicians start each session with context. Clinical decisions stay with the care team.",
+        "audience": "Behavioral health providers and therapists who treat adolescents in the United States"
       }
     },
     "accessibility": {

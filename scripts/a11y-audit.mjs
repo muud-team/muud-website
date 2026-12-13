@@ -17,6 +17,7 @@ const ROUTES = [
   "",
   "/colegios",
   "/empresas",
+  "/salud",
   "/blog",
   "/blog/primer-mes-clases-mas-violento",
   "/accesibilidad",
