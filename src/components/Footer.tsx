@@ -4,6 +4,7 @@ import { Link } from '@/i18n/routing';
 import LanguageSwitcher from './LanguageSwitcher';
 import NewTabHint from './NewTabHint';
 import CookiePreferencesButton from './CookiePreferencesButton';
+import SocialIcon from './SocialIcon';
 
 interface FooterProps {
   variant?: "general" | "colegios" | "empresas" | "salud";
@@ -24,21 +25,25 @@ export default function Footer({ variant = "general" }: FooterProps) {
           <div>
             <Image
               className="foot-logo"
-              src="https://cdn.prod.website-files.com/64836681fe716f7bceb62090/64836681fe716f7bceb620c8_Logo%20MUUD%20(1).png"
+              src="/brand/logo-muud-square.png"
               alt="MUUD"
-              width={140}
-              height={140}
+              width={517}
+              height={509}
+              sizes="140px"
             />
             <p>{description}</p>
             <div className="foot-socials">
               <a href="https://www.instagram.com/muud.app/" target="_blank" rel="noopener noreferrer">
-                <Image src="https://cdn.prod.website-files.com/64836681fe716f7bceb62090/662996d8d341aac4a3f456c2_4.png" alt="Instagram" width={20} height={20} />
+                <SocialIcon network="instagram" />
+                <span className="sr-only">Instagram</span>
               <NewTabHint /></a>
               <a href="https://www.linkedin.com/company/muud-app/" target="_blank" rel="noopener noreferrer">
-                <Image src="https://cdn.prod.website-files.com/64836681fe716f7bceb62090/662996d8c30fbb4b5a0b44df_5.png" alt="LinkedIn" width={20} height={20} />
+                <SocialIcon network="linkedin" />
+                <span className="sr-only">LinkedIn</span>
               <NewTabHint /></a>
               <a href="https://www.facebook.com/muud.app.latam" target="_blank" rel="noopener noreferrer">
-                <Image src="https://cdn.prod.website-files.com/64836681fe716f7bceb62090/662998f198f0c8cbcff2509b_Disen%CC%83o%20sin%20ti%CC%81tulo.png" alt="Facebook" width={20} height={20} />
+                <SocialIcon network="facebook" />
+                <span className="sr-only">Facebook</span>
               <NewTabHint /></a>
             </div>
           </div>
@@ -52,7 +57,9 @@ export default function Footer({ variant = "general" }: FooterProps) {
               <a href="https://school.muud.app/welcome" target="_blank" rel="noopener noreferrer">{t('schoolLogin')}<NewTabHint /></a>
             ) : variant === "empresas" ? (
               <a href="https://business.muud.app" target="_blank" rel="noopener noreferrer">{t('businessLogin')}<NewTabHint /></a>
-            ) : null}
+            ) : (
+              <a href="https://health.muud.app/" target="_blank" rel="noopener noreferrer">{t('healthLogin')}<NewTabHint /></a>
+            )}
           </nav>
           <nav className="foot-col" aria-labelledby="foot-legal">
             <h2 id="foot-legal">{t('legalTitle')}</h2>
@@ -60,6 +67,7 @@ export default function Footer({ variant = "general" }: FooterProps) {
             <Link href="/eula" locale={locale}>{t('eula')}</Link>
             <Link href="/politica-de-privacidad" locale={locale}>{t('privacyPolicy')}</Link>
             <Link href="/dpa" locale={locale}>{t('dpa')}</Link>
+            <a href="https://trust.inc/muud" target="_blank" rel="noopener noreferrer">{t('trustCenter')}<NewTabHint /></a>
             <Link href="/accesibilidad" locale={locale}>{t('accessibility')}</Link>
             <CookiePreferencesButton />
             <a href="https://forms.gle/qXwFsM4n2VEnoo5h7" target="_blank" rel="noopener noreferrer">{t('deleteAccount')}<NewTabHint /></a>
@@ -67,11 +75,11 @@ export default function Footer({ variant = "general" }: FooterProps) {
           <div className="foot-col">
             <h2>{t('contactTitle')}</h2>
             <div className="foot-contact">
-              <Image src="/brand/location.svg" alt="" width={18} height={18} style={{ marginTop: 2 }} />
+              <Image src="/brand/location.svg" alt="" width={18} height={19} style={{ marginTop: 2 }} />
               <span>{t('address')}</span>
             </div>
             <div className="foot-contact">
-              <Image src="/brand/mail.svg" alt="" width={18} height={18} style={{ marginTop: 2 }} />
+              <Image src="/brand/mail.svg" alt="" width={18} height={19} style={{ marginTop: 2 }} />
               <a href="mailto:hola@muud.app" className="foot-inline">{t('email')}</a>
             </div>
           </div>

@@ -13,7 +13,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "primer-mes-clases-mas-violento",
     title: "El primer mes de clases más violento del que tengamos registro. Y recién empezamos.",
     date: "2026-04-06",
-    image: "https://media.licdn.com/dms/image/v2/D4D12AQG3tgUZZwSfAw/article-cover_image-shrink_720_1280/B4DZ1lHIceHIAI-/0/1775517865760?e=2147483647&v=beta&t=LPr2R9szgRK93sGAAMZqF13DXsh4yZoLF4a-6eVVuKA",
+    image: "/blog/primer-mes-clases-mas-violento.webp",
     summary: "Chile arrancó el año escolar con un asesinato, un alumno armado por semana y una bomba silenciosa que nadie quiere ver. La respuesta del Estado: un pórtico y una charla.",
     tags: ["Violencia escolar", "Salud mental", "Políticas públicas"],
     content: `Chile arrancó el año escolar con un asesinato, un alumno armado por semana y una bomba silenciosa que nadie quiere ver. La respuesta del Estado: un pórtico y una charla.
@@ -108,7 +108,7 @@ La diferencia entre un Estado que previene y uno que reacciona no es de presupue
     slug: "chile-regulando-celular-atraso",
     title: "Chile no está regulando el celular. Está regulando su propio atraso mientras el mundo avanza con inteligencia artificial",
     date: "2026-02-20",
-    image: "https://media.licdn.com/dms/image/v2/D4D12AQFNOyIvLZF3Sg/article-cover_image-shrink_720_1280/B4DZx4tgVSJwAM-/0/1771551721503?e=2147483647&v=beta&t=b4xDMmWzMNK7capprcouqjoQ2l6n6IZtRxDyci9cDmM",
+    image: "/blog/chile-regulando-celular-atraso.webp",
     summary: "Mientras el mundo se reorganiza en torno a la IA y las economías desarrolladas rediseñan sus sistemas educativos, Chile ha optado por prohibir el celular en las salas de clases.",
     tags: ["Tecnología", "Educación", "Políticas públicas"],
     content: `Chile acaba de tomar una decisión histórica, pero no por su visión de vanguardia, sino por su absoluta incapacidad de comprender el presente. Mientras el mundo se reorganiza en torno a la Inteligencia Artificial y las economías desarrolladas rediseñan sus sistemas para que los estudiantes aprendan a colaborar con algoritmos, Chile ha optado por el camino opuesto: prohibir el celular en las salas de clases. No se trata de integrar, ni de formar criterio, sino simplemente de vetar.
@@ -145,7 +145,7 @@ En una década, cuando estos jóvenes enfrenten un mercado laboral donde la IA s
     slug: "slep-estafa-publica",
     title: "SLEP = Sigue La Estafa Pública: ¿Quién pidió este Frankenstein educativo?",
     date: "2025-07-20",
-    image: "https://media.licdn.com/dms/image/v2/D4E12AQFyrUh27cvAZQ/article-cover_image-shrink_600_2000/B4EZgqPl0hGUAQ-/0/1753055387430?e=2147483647&v=beta&t=trTWvTh2Njylz1tv95hlXgQvYEBB69MoSE3CVfnMt_A",
+    image: "/blog/slep-estafa-publica.webp",
     summary: "La reforma educacional de 2014 que creó los Servicios Locales de Educación Pública (SLEP) reemplazó el control municipal con una burocracia igual de disfuncional.",
     tags: ["Educación pública", "SLEP", "Políticas públicas"],
     content: `¿Te acuerdas cuando nos vendieron la pomada de que íbamos a "rescatar la educación pública"? Era 2014 y desde La Moneda, la entonces presidenta Michelle Bachelet anunciaba con bombos y platillos el fin de la municipalización, esa herencia de la dictadura que había transformado a los alcaldes en sostenedores educativos, con más poder para firmar convenios que para garantizar calidad. La promesa era clara: quitarle la educación a los municipios y crear un nuevo sistema "profesionalizado, moderno y descentralizado" llamado Servicios Locales de Educación Pública.
@@ -176,7 +176,7 @@ Esto no se arregla con un cambio de logo, ni con una "mesa técnica", ni con una
     slug: "vacaciones-invierno-sistema-colapsado",
     title: "Vacaciones de invierno, regreso a clases… ¿y el sistema colapsado sigue igual o peor?",
     date: "2025-07-15",
-    image: "https://media.licdn.com/dms/image/v2/D5612AQFSiNH9riqcPw/article-cover_image-shrink_423_752/B56ZgLxRNCHQAY-/0/1752544122940?e=2147483647&v=beta&t=dV0roeV8Zxxx_PsLUMQtCdhS-vUfB0DouIX2FowaIJ4",
+    image: "/blog/vacaciones-invierno-sistema-colapsado.webp",
     summary: "Regresamos a clases y el escenario no solo seguía igual de tóxico, sino más violento, más saturado, más desesperanzado. Los conflictos no tomaron vacaciones.",
     tags: ["Violencia escolar", "Salud mental", "Docentes"],
     content: `Volvimos. Con esa fe casi religiosa de que el receso invernal iba a hacer magia: que las mantas, el chocolate caliente y dos semanas de pausa serían suficientes para recomponer lo irrecomponible. Pero no. Ni la nieve, ni el Netflix lograron anestesiar lo que ya era evidente antes de salir: el sistema escolar chileno está gritando auxilio… o ya se quebró del todo, y nosotros seguimos mirando para el lado, como si nada.
@@ -207,7 +207,7 @@ Hay que invertir en salud mental. Hay que formar equipos con sentido. Hay que cu
     slug: "cronica-indiferencia-anunciada",
     title: "Crónica de una Indiferencia Anunciada: Violencia Escolar y Autoridades Ausentes",
     date: "2025-06-13",
-    image: "https://media.licdn.com/dms/image/v2/D4E12AQG9eDsIGwMySg/article-cover_image-shrink_720_1280/B4EZdqDsabHsAI-/0/1749831043784?e=2147483647&v=beta&t=F3wiM99zKctMRTZiQkkA6aH__V3Zf-ggaejQnpLYEzo",
+    image: "/blog/cronica-indiferencia-anunciada.webp",
     summary: "Más de 1.500 denuncias por violencia escolar en solo tres meses: una cifra escalofriante que el Ministerio de Educación insiste en disfrazar con eufemismos burocráticos.",
     tags: ["Violencia escolar", "Convivencia", "Políticas públicas"],
     content: `Mayo y lo que va de junio de 2025 en Chile han sido exactamente la pesadilla predecible que las autoridades parecían estar esperando para reaccionar — o eso pensábamos con ingenuidad. Más de 1.500 denuncias por violencia escolar en solo tres meses; una cifra escalofriante que el Ministerio de Educación insiste en disfrazar con un eufemismo burocrático llamado "protocolo reforzado", como si las palabras mágicamente borraran años de negligencia.
@@ -232,7 +232,7 @@ Si seguimos creyendo que este teatro policial de detectores, discursos de "mano 
     slug: "normalizamos-nino-8-anos",
     title: "¿En qué momento normalizamos que un niño de 8 años decida cuándo entra al colegio?",
     date: "2025-05-28",
-    image: "https://media.licdn.com/dms/image/v2/D4E12AQFp17VAfHTRAg/article-cover_image-shrink_720_1280/B4EZcZNj5FG4AI-/0/1748474675660?e=2147483647&v=beta&t=KXUEOVfRsxbBuuYa0YHWxUB8UXp1XLwxxEXTGKPolEs",
+    image: "/blog/normalizamos-nino-8-anos.webp",
     summary: "La disciplina murió hace rato, sepultada entre leyes bienintencionadas que, bajo la bandera de los derechos esenciales, olvidaron el pilar estructural del respeto y los deberes.",
     tags: ["Disciplina", "Convivencia", "Leyes educativas"],
     content: `La escena es simple, cotidiana. Estoy sentado en la entrada de un colegio, esperando a una sostenedora, cuando presencio una escena que no necesita nombres ni ubicaciones para incomodar. Un niño, acompañado de su madre, llega con cinco minutos de retraso. Nada fuera de lo común. Se sientan. Comparten una sopaipilla con queso como desayuno improvisado. El niño no entra. Lo curioso es que no es que no pueda… es que no quiere.
@@ -261,7 +261,7 @@ La escuela sigue siendo el espejo más honesto — y más brutal — de la socie
     slug: "narco-va-ganando",
     title: "Todavía creemos que puede cambiar… pero el narco va ganando",
     date: "2025-05-05",
-    image: "https://media.licdn.com/dms/image/v2/D4E12AQE7m3kyCtHnGA/article-cover_image-shrink_720_1280/B4EZahVMHgHkAM-/0/1746463409300?e=2147483647&v=beta&t=gVrIYo77xOoi38IHM7wgicI9mESy2BFd8xGhPEtAtII",
+    image: "/blog/narco-va-ganando.webp",
     summary: "El narcotráfico se ha infiltrado en colegios de todos los estratos sociales chilenos. Las organizaciones criminales operan abiertamente mientras las instituciones del Estado permanecen ineficaces.",
     tags: ["Narcotráfico", "Violencia escolar", "Seguridad"],
     content: `En Chile ya no sorprende que el narco tenga llaves del colegio. Las noticias recientes lo confirman: en Lo Espejo, un narcotraficante regaló kits escolares y fue ovacionado en una reunión de apoderados; en La Pintana, se denunció que bandas ofrecen "protección" a escuelas a cambio de silencio y libre tránsito de sus operadores. En Valparaíso, docentes han renunciado por amenazas directas tras sancionar a estudiantes ligados a clanes familiares del narco. Ya no es caricatura ni leyenda urbana. Es rutina.
@@ -288,7 +288,7 @@ Mi pregunta es simple: ¿Cuándo nos vamos a poner de acuerdo? Porque si no hace
     slug: "escuela-congreso-no-ve",
     title: "La escuela que el Congreso no ve… y la ley de convivencia que no resuelve nada",
     date: "2025-04-14",
-    image: "https://media.licdn.com/dms/image/v2/D4E12AQFu4OyExyX3Xg/article-cover_image-shrink_720_1280/B4EZY2GQLGGYAI-/0/1744664331637?e=2147483647&v=beta&t=AVkuLfd2lAndIqTjMcMcZEZmFpQfbgNJADggR0kvq0w",
+    image: "/blog/escuela-congreso-no-ve.webp",
     summary: "La Ley de Convivencia Escolar que se tramita en el Congreso es un catálogo de buenas intenciones desconectado de la rutina escolar real, sin un peso adicional de presupuesto.",
     tags: ["Convivencia escolar", "Leyes", "Políticas públicas"],
     content: `Hay algo casi tragicómico en el ciclo eterno de la educación chilena: cada elección presidencial se convierte en un festival de promesas recicladas, donde los expertos de siempre — sí, los mismos de siempre — vuelven a decir lo mismo de siempre. "Transformar la educación", "priorizar la sala de clases", "modernizar el sistema". Palabras que suenan bonitas en seminarios, pero que, al ras de suelo, no cambian nada.
@@ -313,7 +313,7 @@ Ojalá, de una vez por todas, también sea el año de escuchar a quienes están 
     slug: "inclusion-a-la-deriva",
     title: "Inclusión a la deriva: el experimento fallido que pagan alumnos y docentes",
     date: "2025-03-18",
-    image: "https://media.licdn.com/dms/image/v2/D4E12AQFQt_j7J5fyQA/article-cover_image-shrink_720_1280/B4EZWrO22hGYAI-/0/1742334557014?e=2147483647&v=beta&t=iAfGSIfAQERAT7tTm_hOV5iNb9YpJmCMxsxTomzzz0Q",
+    image: "/blog/inclusion-a-la-deriva.webp",
     summary: "La Ley de Inclusión Escolar ha creado aulas caóticas y docentes sobrecargados sin la preparación adecuada. La inclusión real requiere formación, recursos y acompañamiento.",
     tags: ["Inclusión", "Educación", "Reforma"],
     content: `Navegar sin rumbo siempre termina en naufragio. La inclusión escolar, sin planificación ni apoyo real, es un barco a la deriva donde quienes más sufren son alumnos y docentes.

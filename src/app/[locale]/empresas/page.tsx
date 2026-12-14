@@ -138,18 +138,19 @@ export default function EmpresasPage() {
                 className="hero-phone"
                 src="/tablet_preview_es.webp"
                 alt={t('hero.phoneAlt')}
-                width={480}
-                height={640}
-                priority
+                width={1000}
+                height={1000}
+                sizes="(max-width: 860px) 88vw, 460px"
+                preload
               />
               <div className="float f-emoji1">
-                <Image src="https://cdn.prod.website-files.com/64836681fe716f7bceb62090/648c7b0c3b9fe43db2692351_emoji-1.png" alt="" width={88} height={88} />
+                <Image src="/emoji/emoji-1.png" alt="" width={1200} height={402} sizes="88px" />
               </div>
               <div className="float f-emoji2">
-                <Image src="https://cdn.prod.website-files.com/64836681fe716f7bceb62090/648c7b3f57ea33947ec4d65e_emoji-2.png" alt="" width={74} height={74} />
+                <Image src="/emoji/emoji-2.png" alt="" width={297} height={1200} sizes="74px" />
               </div>
-              <Image className="float f-star f-s1" src="/brand/star-white.svg" alt="" width={26} height={26} />
-              <Image className="float f-star f-s2" src="/brand/star-white.svg" alt="" width={20} height={20} />
+              <Image className="float f-star f-s1" src="/brand/star-white.svg" alt="" width={26} height={25} />
+              <Image className="float f-star f-s2" src="/brand/star-white.svg" alt="" width={20} height={19} />
             </div>
           </div>
         </section>
@@ -168,11 +169,11 @@ export default function EmpresasPage() {
                   <span className="num" aria-hidden="true">{p.number}</span>
                   <Image
                     className="prob-face"
-                    src={`https://cdn.prod.website-files.com/64836681fe716f7bceb62090/${
-                      i === 0 ? '648b410d0dd822359603da79_Flushed%20Face.png' :
-                      i === 1 ? '648b40eeb63c52812b77e9ad_Angry%20Face.png' :
-                      i === 2 ? '648b40e4b4ce483ba43c9dac_Pensive%20Face.png' :
-                      '648b40fac1081537aaaed288_Face%20With%20Head%20Bandage.png'
+                    src={`/emoji/${
+                      i === 0 ? 'face-flushed.png' :
+                      i === 1 ? 'face-angry.png' :
+                      i === 2 ? 'face-pensive.png' :
+                      'face-head-bandage.png'
                     }`}
                     alt=""
                     width={62}
@@ -200,7 +201,7 @@ export default function EmpresasPage() {
                   height={600}
                 />
                 <div className="float f-emoji2" style={{ left: "auto", right: "-2%", bottom: "8%" }}>
-                  <Image src="https://cdn.prod.website-files.com/64836681fe716f7bceb62090/648c7b0c3b9fe43db2692351_emoji-1.png" alt="" width={74} height={74} />
+                  <Image src="/emoji/emoji-1.png" alt="" width={1200} height={402} sizes="74px" />
                 </div>
               </div>
               <div className="split-copy reveal" data-d="1">
@@ -365,7 +366,7 @@ export default function EmpresasPage() {
               </blockquote>
               <figcaption className="by">
                 <Image
-                  src="https://cdn.prod.website-files.com/64836681fe716f7bceb62090/648c7bbb3fa58727d47c3b42_character-muud.png"
+                  src="/brand/character-muud.png"
                   alt=""
                   width={54}
                   height={54}
@@ -409,10 +410,10 @@ export default function EmpresasPage() {
                 <p className="lede">{t('cta.subtitle')}</p>
                 <div className="cta-stores">
                   <a href="https://apps.apple.com/cl/app/m%C3%BCud/id6455428632" target="_blank" rel="noopener noreferrer">
-                    <Image src="/brand/app-store.svg" alt={t('cta.downloadAppStore')} width={140} height={50} />
+                    <Image src="/brand/app-store.svg" alt={t('cta.downloadAppStore')} width={140} height={42} />
                   <NewTabHint /></a>
                   <a href="https://play.google.com/store/apps/details?id=app.muud" target="_blank" rel="noopener noreferrer">
-                    <Image src="/brand/google-play.svg" alt={t('cta.downloadPlayStore')} width={140} height={50} />
+                    <Image src="/brand/google-play.svg" alt={t('cta.downloadPlayStore')} width={140} height={42} />
                   <NewTabHint /></a>
                 </div>
               </div>

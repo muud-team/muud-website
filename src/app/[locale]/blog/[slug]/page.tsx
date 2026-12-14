@@ -8,7 +8,7 @@ import Footer from "@/components/Footer";
 import NewTabHint from "@/components/NewTabHint";
 import { NewsletterSection } from "@/components/SharedSections";
 import JsonLd from "@/components/JsonLd";
-import { alternatesFor, localizedUrl, ogLocales } from "@/lib/seo";
+import { alternatesFor, localizedUrl, ogLocales, SITE_URL } from "@/lib/seo";
 import { articleSchema, breadcrumbSchema, graph, webPageSchema } from "@/lib/structured-data";
 import { BLOG_POSTS, getPostBySlug, formatDate } from "@/data/blog-posts";
 
@@ -97,7 +97,7 @@ export default async function BlogPostPage({ params }: Props) {
       slug: post.slug,
       headline: post.title,
       description: post.summary,
-      image: post.image,
+      image: `${SITE_URL}${post.image}`,
       datePublished: post.date,
       tags: post.tags,
       wordCount: post.content.trim().split(/\s+/).length,
@@ -119,7 +119,7 @@ export default async function BlogPostPage({ params }: Props) {
               alt=""
               fill
               style={{ objectFit: "cover" }}
-              priority
+              preload
               sizes="100vw"
             />
             <div className="blog-post-hero-overlay" />
@@ -135,7 +135,7 @@ export default async function BlogPostPage({ params }: Props) {
               <h1 lang="es">{post.title}</h1>
               <div className="blog-post-byline">
                 <Image
-                  src="https://cdn.prod.website-files.com/64836681fe716f7bceb62090/648c7bbb3fa58727d47c3b42_character-muud.png"
+                  src="/brand/character-muud.png"
                   alt=""
                   width={44}
                   height={44}
