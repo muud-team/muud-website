@@ -8,6 +8,7 @@ import NewTabHint from "@/components/NewTabHint";
 import ContactForm from "@/components/ContactForm";
 import JsonLd from "@/components/JsonLd";
 import { alternatesFor, buildOpenGraph, localizedUrl } from "@/lib/seo";
+import { markdownUrl } from "@/lib/markdown";
 import { breadcrumbSchema, faqSchema, graph, howToSchema, serviceSchema, webPageSchema } from "@/lib/structured-data";
 
 /**
@@ -65,8 +66,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     alternates: {
       // The page is aimed at U.S. clinics, so English is the fallback language.
       ...alternatesFor(locale, PATH, "en"),
-      // Plain-Markdown twin of this page for agents and LLM crawlers.
-      types: { "text/markdown": `${localizedUrl(locale, PATH)}.md` },
+      // English plain-Markdown twin of this page, for agents and LLM crawlers.
+      types: { "text/markdown": markdownUrl("health") },
     },
   };
 }
