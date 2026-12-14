@@ -2,16 +2,20 @@
   "nav": {
     "schools": "Escolas",
     "business": "Empresas",
+    "health": "Saúde",
     "login": "Entrar",
     "loginSchool": "Escola",
     "loginSchoolDescription": "Plataforma para instituições",
     "loginBusiness": "Empresa",
     "loginBusinessDescription": "Bem-estar para equipes",
+    "loginHealth": "Saúde",
+    "loginHealthDescription": "Clínicas e terapeutas",
     "scheduleDemo": "Agendar demonstração",
     "openMenu": "Abrir menu",
     "closeMenu": "Fechar menu",
     "forSchools": "Para escolas",
     "forBusiness": "Para empresas",
+    "forHealth": "Para clínicas",
     "home": "MUUD, ir para o início",
     "solutionsNav": "Soluções",
     "sectionsNav": "Seções desta página",
@@ -27,11 +31,13 @@
     "home": "Início",
     "schoolLogin": "Acesso escolas",
     "businessLogin": "Acesso empresas",
+    "healthLogin": "Acesso saúde",
     "legalTitle": "Legal",
     "termsAndConditions": "Termos e condições",
     "privacyPolicy": "Política de privacidade",
     "eula": "EULA",
     "dpa": "DPA",
+    "trustCenter": "Trust Center",
     "deleteAccount": "Excluir conta",
     "contactTitle": "Contato",
     "address": "Av. Presidente Kennedy 5600, Of. 507, Vitacura, Chile",
@@ -848,6 +854,29 @@
         "Espanha",
         "Suíça"
       ]
+    },
+    "security": {
+      "title": "Segurança e conformidade,",
+      "highlight": "auditadas e transparentes.",
+      "subtitle": "Lidamos com informações de saúde de adolescentes, então segurança não é um detalhe. Nossas políticas, controles e subprocessadores estão publicados em um Trust Center aberto.",
+      "frameworksLabel": "Marcos de conformidade da MÜUD",
+      "status": "Em conformidade",
+      "frameworks": [
+        {
+          "name": "HIPAA",
+          "text": "Salvaguardas administrativas, físicas e técnicas para as informações de saúde protegidas (PHI) dos seus pacientes."
+        },
+        {
+          "name": "SOC 2 Tipo 2",
+          "text": "Controles de segurança avaliados por um auditor independente ao longo de um período de operação, não apenas em um único dia."
+        },
+        {
+          "name": "GDPR",
+          "text": "Tratamento de dados pessoais de acordo com o Regulamento Geral sobre a Proteção de Dados da União Europeia."
+        }
+      ],
+      "cta": "Ver Trust Center",
+      "ctaNote": "Confira políticas, controles e subprocessadores em trust.inc/muud."
     },
     "pilot": {
       "title": "Comece pequeno. Meça.",

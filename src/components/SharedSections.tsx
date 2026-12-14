@@ -4,13 +4,14 @@ import { Link } from '@/i18n/routing';
 import NewsletterForm from "./NewsletterForm";
 import NewTabHint from "./NewTabHint";
 import YouTubeFacade from "./YouTubeFacade";
+import SocialIcon from "./SocialIcon";
 import { BLOG_POSTS, formatDate } from "@/data/blog-posts";
 
 const SOCIAL = [
-  { net: "Instagram", handle: "@muud.app", href: "https://www.instagram.com/muud.app/", icon: "662996d8d341aac4a3f456c2_4.png", bg: "rgba(249,139,107,.16)" },
-  { net: "LinkedIn", handle: "MUUD App", href: "https://www.linkedin.com/company/muud-app/", icon: "662996d8c30fbb4b5a0b44df_5.png", bg: "rgba(84,196,232,.16)" },
-  { net: "Facebook", handle: "muud.app.latam", href: "https://www.facebook.com/muud.app.latam", icon: "662998f198f0c8cbcff2509b_Disen%CC%83o%20sin%20ti%CC%81tulo.png", bg: "rgba(62,155,214,.16)" },
-];
+  { net: "Instagram", handle: "@muud.app", href: "https://www.instagram.com/muud.app/", icon: "instagram", bg: "rgba(249,139,107,.16)", fg: "var(--coral-text)" },
+  { net: "LinkedIn", handle: "MUUD App", href: "https://www.linkedin.com/company/muud-app/", icon: "linkedin", bg: "rgba(84,196,232,.16)", fg: "var(--blue-text)" },
+  { net: "Facebook", handle: "muud.app.latam", href: "https://www.facebook.com/muud.app.latam", icon: "facebook", bg: "rgba(62,155,214,.16)", fg: "var(--blue-text)" },
+] as const;
 
 const LATEST_POSTS = BLOG_POSTS.slice(0, 3);
 
@@ -118,8 +119,8 @@ export function NewsletterSection() {
         <div className="social-grid">
           {socialItems.map((s, i) => (
             <a key={i} className="social-card reveal" data-d={String(i + 1)} href={s.href} target="_blank" rel="noopener noreferrer">
-              <span className="sc-ico" style={{ background: s.bg }}>
-                <Image src={`https://cdn.prod.website-files.com/64836681fe716f7bceb62090/${s.icon}`} alt="" width={26} height={26} />
+              <span className="sc-ico" style={{ background: s.bg, color: s.fg }}>
+                <SocialIcon network={s.icon} size={26} />
               </span>
               <span style={{ display: "flex", flexDirection: "column", lineHeight: 1.25 }}>
                 <span className="sc-net">{s.net}</span>

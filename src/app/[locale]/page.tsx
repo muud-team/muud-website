@@ -60,25 +60,25 @@ export default function HomePage() {
   const problems = [
     {
       num: "01",
-      emoji: "648b40e4b4ce483ba43c9dac_Pensive%20Face.png",
+      emoji: "face-pensive.png",
       title: t('problems.items.0.title'),
       desc: t('problems.items.0.description'),
     },
     {
       num: "02",
-      emoji: "648b40eeb63c52812b77e9ad_Angry%20Face.png",
+      emoji: "face-angry.png",
       title: t('problems.items.1.title'),
       desc: t('problems.items.1.description'),
     },
     {
       num: "03",
-      emoji: "648b40fac1081537aaaed288_Face%20With%20Head%20Bandage.png",
+      emoji: "face-head-bandage.png",
       title: t('problems.items.2.title'),
       desc: t('problems.items.2.description'),
     },
     {
       num: "04",
-      emoji: "648b410d0dd822359603da79_Flushed%20Face.png",
+      emoji: "face-flushed.png",
       title: t('problems.items.3.title'),
       desc: t('problems.items.3.description'),
     },
@@ -176,10 +176,10 @@ export default function HomePage() {
               <div className="hero-cta reveal" data-d="3">
                 <div className="stores">
                   <a href="https://apps.apple.com/cl/app/m%C3%BCud/id6455428632" aria-label={t('hero.downloadAppStore')}>
-                    <Image src="/brand/app-store.svg" alt={t('cta.downloadAppStore')} width={140} height={50} />
+                    <Image src="/brand/app-store.svg" alt={t('cta.downloadAppStore')} width={140} height={42} />
                   </a>
                   <a href="https://play.google.com/store/apps/details?id=app.muud" aria-label={t('hero.downloadPlayStore')}>
-                    <Image src="/brand/google-play.svg" alt={t('cta.downloadPlayStore')} width={140} height={50} />
+                    <Image src="/brand/google-play.svg" alt={t('cta.downloadPlayStore')} width={140} height={42} />
                   </a>
                 </div>
               </div>
@@ -190,11 +190,11 @@ export default function HomePage() {
             </div>
             <div className="hero-visual reveal" data-d="2">
               <div className="hero-blob" />
-              <Image className="hero-phone" src="/tablet_preview_es.webp" alt={t('hero.phoneAlt')} width={480} height={640} priority />
-              <div className="float f-emoji1"><Image src="https://cdn.prod.website-files.com/64836681fe716f7bceb62090/648c7b0c3b9fe43db2692351_emoji-1.png" alt="" width={88} height={88} /></div>
-              <div className="float f-emoji2"><Image src="https://cdn.prod.website-files.com/64836681fe716f7bceb62090/648c7b3f57ea33947ec4d65e_emoji-2.png" alt="" width={74} height={74} /></div>
-              <Image className="float f-star f-s1" src="/brand/star-white.svg" alt="" width={26} height={26} />
-              <Image className="float f-star f-s2" src="/brand/star-white.svg" alt="" width={20} height={20} />
+              <Image className="hero-phone" src="/tablet_preview_es.webp" alt={t('hero.phoneAlt')} width={1000} height={1000} sizes="(max-width: 860px) 88vw, 460px" preload />
+              <div className="float f-emoji1"><Image src="/emoji/emoji-1.png" alt="" width={1200} height={402} sizes="88px" /></div>
+              <div className="float f-emoji2"><Image src="/emoji/emoji-2.png" alt="" width={297} height={1200} sizes="74px" /></div>
+              <Image className="float f-star f-s1" src="/brand/star-white.svg" alt="" width={26} height={25} />
+              <Image className="float f-star f-s2" src="/brand/star-white.svg" alt="" width={20} height={19} />
             </div>
           </div>
         </section>
@@ -203,11 +203,11 @@ export default function HomePage() {
         <section className="context">
           <div className="wrap">
             <div className="context-card reveal">
-              <Image className="star-bg" src="/brand/star-outline.svg" alt="" width={160} height={160} />
+              <Image className="star-bg" src="/brand/star-outline.svg" alt="" width={160} height={164} />
               <p>{t('context.text')}</p>
               <div className="ctx-media">
-                <Image className="ctx-emoji" src="https://cdn.prod.website-files.com/64836681fe716f7bceb62090/648c7bac38164fd8fc55ed9e_emoji-4.png" alt="" width={120} height={120} />
-                <Image className="ctx-muudy" src="/muudy.png" alt="Muudy" width={300} height={300} />
+                <Image className="ctx-emoji" src="/emoji/emoji-4.png" alt="" width={367} height={1200} sizes="(max-width: 860px) 90px, 120px" />
+                <Image className="ctx-muudy" src="/muudy.png" alt="Muudy" width={500} height={500} sizes="(max-width: 860px) 220px, 400px" />
               </div>
             </div>
           </div>
@@ -225,7 +225,7 @@ export default function HomePage() {
               {problems.map((p, i) => (
                 <article key={p.num} className="prob-card reveal" data-d={String(i + 1)}>
                   <span className="num" aria-hidden="true">{p.num}</span>
-                  <Image className="prob-face" src={`https://cdn.prod.website-files.com/64836681fe716f7bceb62090/${p.emoji}`} alt="" width={62} height={62} />
+                  <Image className="prob-face" src={`/emoji/${p.emoji}`} alt="" width={62} height={62} />
                   <h3>{p.title}</h3>
                   <p>{p.desc}</p>
                 </article>
@@ -239,7 +239,7 @@ export default function HomePage() {
           <div className="wrap about-grid">
             <div className="about-visual reveal">
               <div className="about-ring" />
-              <Image className="about-char" src="https://cdn.prod.website-files.com/64836681fe716f7bceb62090/648c7bbb3fa58727d47c3b42_character-muud.png" alt={t('about.characterAlt')} width={300} height={300} />
+              <Image className="about-char" src="/brand/character-muud.png" alt={t('about.characterAlt')} width={300} height={300} />
             </div>
             <div className="about-copy reveal" data-d="1">
               <span className="eyebrow">{t('about.eyebrow')}</span>
@@ -348,10 +348,10 @@ export default function HomePage() {
                 <p className="lede">{t('cta.subtitle')}</p>
                 <div className="cta-stores">
                   <a href="https://apps.apple.com/cl/app/m%C3%BCud/id6455428632" target="_blank" rel="noopener noreferrer">
-                    <Image src="/brand/app-store.svg" alt={t('cta.downloadAppStore')} width={140} height={50} />
+                    <Image src="/brand/app-store.svg" alt={t('cta.downloadAppStore')} width={140} height={42} />
                   <NewTabHint /></a>
                   <a href="https://play.google.com/store/apps/details?id=app.muud" target="_blank" rel="noopener noreferrer">
-                    <Image src="/brand/google-play.svg" alt={t('cta.downloadPlayStore')} width={140} height={50} />
+                    <Image src="/brand/google-play.svg" alt={t('cta.downloadPlayStore')} width={140} height={42} />
                   <NewTabHint /></a>
                 </div>
               </div>

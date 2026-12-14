@@ -12,12 +12,15 @@ interface NavLink {
 }
 
 interface NavProps {
-  activePage?: "colegios" | "empresas" | null;
+  activePage?: "colegios" | "empresas" | "salud" | null;
   sectionLinks?: NavLink[];
   mobileLinks?: NavLink[];
 }
 
 const DEMO_URL = "https://calendar.app.google/eM6oThKNK9euEWmg7";
+const SCHOOL_LOGIN_URL = "https://school.muud.app/welcome";
+const BUSINESS_LOGIN_URL = "https://business.muud.app";
+const HEALTH_LOGIN_URL = "https://health.muud.app/";
 
 export default function Nav({
   activePage = null,
@@ -83,24 +86,28 @@ export default function Nav({
           <Link href="/" aria-label={t("home")}>
             <Image
               className="nav-logo"
-              src="https://cdn.prod.website-files.com/64836681fe716f7bceb62090/648b48a7eea9e32297b833ff_Copia%20de%20Logo%20Final%20Muud%20(1).png"
+              src="/brand/logo-muud.png"
               alt=""
-              width={120}
-              height={38}
-              priority
+              width={400}
+              height={341}
+              sizes="45px"
+              preload
             />
           </Link>
-          <nav className="seg" aria-label={t("solutionsNav")}>
-            <Link href="/colegios" className={activePage === "colegios" ? "active" : ""} aria-current={activePage === "colegios" ? "page" : undefined}>{t("schools")}</Link>
-            <Link href="/empresas" className={activePage === "empresas" ? "active" : ""} aria-current={activePage === "empresas" ? "page" : undefined}>{t("business")}</Link>
-          </nav>
-          {sectionLinks.length > 0 && (
-            <nav className="nav-links" aria-label={t("sectionsNav")}>
-              {sectionLinks.map((l) => (
-                <a key={l.href} href={l.href}>{l.label}</a>
-              ))}
+          <div className="nav-center">
+            <nav className="seg" aria-label={t("solutionsNav")}>
+              <Link href="/colegios" className={activePage === "colegios" ? "active" : ""} aria-current={activePage === "colegios" ? "page" : undefined}>{t("schools")}</Link>
+              <Link href="/empresas" className={activePage === "empresas" ? "active" : ""} aria-current={activePage === "empresas" ? "page" : undefined}>{t("business")}</Link>
+              <Link href="/salud" className={activePage === "salud" ? "active" : ""} aria-current={activePage === "salud" ? "page" : undefined}>{t("health")}</Link>
             </nav>
-          )}
+            {sectionLinks.length > 0 && (
+              <nav className="nav-links" aria-label={t("sectionsNav")}>
+                {sectionLinks.map((l) => (
+                  <a key={l.href} href={l.href}>{l.label}</a>
+                ))}
+              </nav>
+            )}
+          </div>
           <div className="nav-actions">
             <div
               ref={loginRef}
@@ -122,20 +129,20 @@ export default function Nav({
                 </svg>
               </button>
               <div className="login-menu" id="login-menu">
-                <a href="https://school.muud.app/welcome">
+                <a href={SCHOOL_LOGIN_URL}>
                   <span className="lm-ico" aria-hidden="true" style={{ background: "rgba(84,196,232,.16)" }}>🏫</span>
                   <span>{t("loginSchool")}<small>{t("loginSchoolDescription")}</small></span>
                 </a>
-                <a href="https://business.muud.app">
+                <a href={BUSINESS_LOGIN_URL}>
                   <span className="lm-ico" aria-hidden="true" style={{ background: "rgba(249,139,107,.16)" }}>💼</span>
                   <span>{t("loginBusiness")}<small>{t("loginBusinessDescription")}</small></span>
                 </a>
+                <a href={HEALTH_LOGIN_URL}>
+                  <span className="lm-ico" aria-hidden="true" style={{ background: "rgba(200,192,242,.28)" }}>🩺</span>
+                  <span>{t("loginHealth")}<small>{t("loginHealthDescription")}</small></span>
+                </a>
               </div>
             </div>
-            <a href={DEMO_URL} className="btn btn-primary nav-demo" target="_blank" rel="noopener noreferrer">
-              {t("scheduleDemo")}
-              <NewTabHint />
-            </a>
             <button
               type="button"
               className="nav-burger"
@@ -177,14 +184,20 @@ export default function Nav({
             {activePage !== "empresas" && (
               <Link href="/empresas" onClick={closeMobileMenu}>{t("forBusiness")}</Link>
             )}
+            {activePage !== "salud" && (
+              <Link href="/salud" onClick={closeMobileMenu}>{t("forHealth")}</Link>
+            )}
           </nav>
           <div className="mm-login">
             <span className="mm-login-label">{t("login")}</span>
-            <a href="https://school.muud.app/welcome" className="btn btn-ghost" onClick={closeMobileMenu}>
+            <a href={SCHOOL_LOGIN_URL} className="btn btn-ghost" onClick={closeMobileMenu}>
               <span aria-hidden="true">🏫</span> {t("loginSchool")}
             </a>
-            <a href="https://business.muud.app" className="btn btn-ghost" onClick={closeMobileMenu}>
+            <a href={BUSINESS_LOGIN_URL} className="btn btn-ghost" onClick={closeMobileMenu}>
               <span aria-hidden="true">💼</span> {t("loginBusiness")}
+            </a>
+            <a href={HEALTH_LOGIN_URL} className="btn btn-ghost" onClick={closeMobileMenu}>
+              <span aria-hidden="true">🩺</span> {t("loginHealth")}
             </a>
           </div>
           <a className="btn btn-primary" href={DEMO_URL} onClick={closeMobileMenu} target="_blank" rel="noopener noreferrer">

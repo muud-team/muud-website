@@ -100,6 +100,7 @@ export default function BlogPage() {
                   fill
                   style={{ objectFit: "cover" }}
                   sizes="(max-width: 860px) 100vw, 55vw"
+                  preload
                 />
               </div>
               <div className="blog-featured-copy">

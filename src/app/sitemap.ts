@@ -21,7 +21,7 @@ const ROUTES: Route[] = [
   { path: '', changeFrequency: 'monthly', priority: 1.0 },
   { path: 'colegios', changeFrequency: 'monthly', priority: 0.9 },
   { path: 'empresas', changeFrequency: 'monthly', priority: 0.9 },
-  { path: 'salud', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-12-12' },
+  { path: 'salud', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-12-14' },
   { path: 'blog', changeFrequency: 'weekly', priority: 0.7 },
   { path: 'accesibilidad', changeFrequency: 'yearly', priority: 0.3 },
 ];

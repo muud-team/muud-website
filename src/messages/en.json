@@ -2,16 +2,20 @@
   "nav": {
     "schools": "Schools",
     "business": "Business",
+    "health": "Health",
     "login": "Sign in",
     "loginSchool": "School",
     "loginSchoolDescription": "Platform for institutions",
     "loginBusiness": "Business",
     "loginBusinessDescription": "Wellbeing for teams",
+    "loginHealth": "Health",
+    "loginHealthDescription": "Clinics and therapists",
     "scheduleDemo": "Schedule demo",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
     "forSchools": "For schools",
     "forBusiness": "For business",
+    "forHealth": "For clinics",
     "home": "MUUD, go to home page",
     "solutionsNav": "Solutions",
     "sectionsNav": "Sections on this page",
@@ -27,11 +31,13 @@
     "home": "Home",
     "schoolLogin": "School access",
     "businessLogin": "Business access",
+    "healthLogin": "Health access",
     "legalTitle": "Legal",
     "termsAndConditions": "Terms and conditions",
     "privacyPolicy": "Privacy policy",
     "eula": "EULA",
     "dpa": "DPA",
+    "trustCenter": "Trust Center",
     "deleteAccount": "Delete account",
     "contactTitle": "Contact",
     "address": "Av. Presidente Kennedy 5600, Of. 507, Vitacura, Chile",
@@ -848,6 +854,29 @@
         "Spain",
         "Switzerland"
       ]
+    },
+    "security": {
+      "title": "Security and compliance,",
+      "highlight": "audited and in the open.",
+      "subtitle": "We handle adolescents’ health information, so security is not an afterthought. Our policies, controls and subprocessors are published in an open Trust Center.",
+      "frameworksLabel": "MÜUD compliance frameworks",
+      "status": "Compliant",
+      "frameworks": [
+        {
+          "name": "HIPAA",
+          "text": "Administrative, physical and technical safeguards for your patients’ protected health information (PHI)."
+        },
+        {
+          "name": "SOC 2 Type 2",
+          "text": "Security controls tested by an independent auditor over an operating period, not just on a single day."
+        },
+        {
+          "name": "GDPR",
+          "text": "Personal data processed in line with the European Union’s General Data Protection Regulation."
+        }
+      ],
+      "cta": "View Trust Center",
+      "ctaNote": "Review policies, controls and subprocessors at trust.inc/muud."
     },
     "pilot": {
       "title": "Start small. Measure.",

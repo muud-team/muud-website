@@ -116,9 +116,13 @@ export default async function LocaleLayout({
   );
 
   return (
+    // data-scroll-behavior lets Next turn off the CSS smooth scroll during route
+    // changes. Without it, the page Fragment's scrollIntoView runs smoothly on
+    // every child from the footer up, and a new page lands at its bottom.
     <html
       lang={locale}
       className={`${bricolage.variable} ${jakarta.variable}`}
+      data-scroll-behavior="smooth"
     >
       <body>
         <a className="skip-link" href="#top">{tA11y('skipToContent')}</a>

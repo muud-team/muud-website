@@ -18,12 +18,14 @@ import { breadcrumbSchema, graph, serviceSchema, webPageSchema } from "@/lib/str
 const PATH = "salud";
 const DEMO_URL = "https://calendar.app.google/eM6oThKNK9euEWmg7";
 const CONTACT_EMAIL = "melania@muud.app";
+const TRUST_CENTER_URL = "https://trust.inc/muud";
 
 type Fact = { value: string; label: string };
 type Labelled = { label: string; text: string };
 type Titled = { title: string; text: string };
 type Impact = { who: string; effect: string };
 type Comparison = { aspect: string; today: string; with: string };
+type Framework = { name: string; text: string };
 
 const QUESTION_ICONS = ["search", "calendar-check", "target", "trend"];
 const GAP_ICONS = ["eye-off", "alarm", "people", "docs"];
@@ -40,6 +42,7 @@ const PILOT_IMAGES = [
   { src: "/salud/step-scale.webp", width: 640, height: 574 },
 ];
 const INCLUDE_ICONS = ["board", "bell", "rocket", "people", "handshake"];
+const FRAMEWORK_ICONS = ["shield", "doc-check", "globe"];
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -110,6 +113,7 @@ export default async function SaludPage({ params }: { params: Promise<{ locale: 
   const billing = t.raw("billing.items") as Titled[];
   const stats = t.raw("traction.stats") as Fact[];
   const countries = t.raw("traction.countries") as string[];
+  const frameworks = t.raw("security.frameworks") as Framework[];
   const pilot = t.raw("pilot.steps") as Titled[];
   const includes = t.raw("cta.includes") as string[];
 
@@ -140,7 +144,7 @@ export default async function SaludPage({ params }: { params: Promise<{ locale: 
   return (
     <>
       <JsonLd data={jsonLd} />
-      <Nav sectionLinks={NAV_LINKS} />
+      <Nav activePage="salud" sectionLinks={NAV_LINKS} />
 
       <main id="top" tabIndex={-1} className="hth">
         {/* HERO */}
@@ -533,6 +537,40 @@ export default async function SaludPage({ params }: { params: Promise<{ locale: 
                 <li key={c}>{c}</li>
               ))}
             </ul>
+          </div>
+        </section>
+
+        {/* SECURITY & COMPLIANCE */}
+        <section id="seguridad" className="sec sec-paper">
+          <div className="wrap">
+            <div className="sec-head reveal">
+              <Heading title={t("security.title")} highlight={t("security.highlight")} />
+              <p>{t("security.subtitle")}</p>
+            </div>
+            <ul className="hth-frameworks" aria-label={t("security.frameworksLabel")}>
+              {frameworks.map((fw, i) => (
+                <li key={fw.name} className="hth-fw reveal" data-d={String(i + 1)}>
+                  <div className="hth-fw-top">
+                    <Icon name={FRAMEWORK_ICONS[i]} />
+                    <span className="hth-fw-status">
+                      <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none">
+                        <path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+                      </svg>
+                      {t("security.status")}
+                    </span>
+                  </div>
+                  <h3>{fw.name}</h3>
+                  <p>{fw.text}</p>
+                </li>
+              ))}
+            </ul>
+            <div className="hth-trust reveal">
+              <a href={TRUST_CENTER_URL} className="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                {t("security.cta")}
+                <NewTabHint />
+              </a>
+              <p>{t("security.ctaNote")}</p>
+            </div>
           </div>
         </section>
 

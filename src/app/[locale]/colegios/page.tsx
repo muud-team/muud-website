@@ -107,11 +107,11 @@ export default function ColegiosPage() {
             </div>
             <div className="hero-visual reveal" data-d="2">
               <div className="hero-blob" />
-              <Image className="hero-phone" src="/tablet_preview_es.webp" alt={t('hero.phoneAlt')} width={480} height={640} priority />
-              <div className="float f-emoji1"><Image src="https://cdn.prod.website-files.com/64836681fe716f7bceb62090/648c7b0c3b9fe43db2692351_emoji-1.png" alt="" width={88} height={88} /></div>
-              <div className="float f-emoji2"><Image src="https://cdn.prod.website-files.com/64836681fe716f7bceb62090/648c7b3f57ea33947ec4d65e_emoji-2.png" alt="" width={74} height={74} /></div>
-              <Image className="float f-star f-s1" src="/brand/star-white.svg" alt="" width={26} height={26} />
-              <Image className="float f-star f-s2" src="/brand/star-white.svg" alt="" width={20} height={20} />
+              <Image className="hero-phone" src="/tablet_preview_es.webp" alt={t('hero.phoneAlt')} width={1000} height={1000} sizes="(max-width: 860px) 88vw, 460px" preload />
+              <div className="float f-emoji1"><Image src="/emoji/emoji-1.png" alt="" width={1200} height={402} sizes="88px" /></div>
+              <div className="float f-emoji2"><Image src="/emoji/emoji-2.png" alt="" width={297} height={1200} sizes="74px" /></div>
+              <Image className="float f-star f-s1" src="/brand/star-white.svg" alt="" width={26} height={25} />
+              <Image className="float f-star f-s2" src="/brand/star-white.svg" alt="" width={20} height={19} />
             </div>
           </div>
         </section>
@@ -130,11 +130,11 @@ export default function ColegiosPage() {
                   <span className="num" aria-hidden="true">{p.number}</span>
                   <Image
                     className="prob-face"
-                    src={`https://cdn.prod.website-files.com/64836681fe716f7bceb62090/${
-                      i === 0 ? '648b40e4b4ce483ba43c9dac_Pensive%20Face.png' :
-                      i === 1 ? '648b40eeb63c52812b77e9ad_Angry%20Face.png' :
-                      i === 2 ? '648b40fac1081537aaaed288_Face%20With%20Head%20Bandage.png' :
-                      '648b410d0dd822359603da79_Flushed%20Face.png'
+                    src={`/emoji/${
+                      i === 0 ? 'face-pensive.png' :
+                      i === 1 ? 'face-angry.png' :
+                      i === 2 ? 'face-head-bandage.png' :
+                      'face-flushed.png'
                     }`}
                     alt=""
                     width={62}
@@ -170,7 +170,7 @@ export default function ColegiosPage() {
               </ul>
             </div>
             <div className="split-visual reveal" data-d="1">
-              <Image className="split-img" src="/muudy.png" alt={t('solution.students.imageAlt')} width={450} height={600} />
+              <Image className="split-img" src="/muudy.png" alt={t('solution.students.imageAlt')} width={450} height={450} />
             </div>
           </div>
 
