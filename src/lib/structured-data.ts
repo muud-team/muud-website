@@ -76,12 +76,15 @@ export function webPageSchema({
   name,
   description,
   breadcrumbId,
+  mainEntityId,
 }: {
   locale: string;
   path?: string;
   name: string;
   description: string;
   breadcrumbId?: string;
+  /** The thing the page is primarily about (e.g. a Service's @id). */
+  mainEntityId?: string;
 }) {
   const url = localizedUrl(locale, path);
   return {
@@ -94,6 +97,7 @@ export function webPageSchema({
     about: { "@id": ORG_ID },
     inLanguage: lang(locale),
     ...(breadcrumbId ? { breadcrumb: { "@id": breadcrumbId } } : {}),
+    ...(mainEntityId ? { mainEntity: { "@id": mainEntityId } } : {}),
   };
 }
 
@@ -145,6 +149,7 @@ export function serviceSchema({
   serviceType,
   description,
   audienceType,
+  offer,
   areaServed = [
     { "@type": "Country", name: "Chile" },
     { "@type": "Place", name: "Latinoamérica" },
@@ -156,6 +161,8 @@ export function serviceSchema({
   serviceType: string;
   description: string;
   audienceType: string;
+  /** A priceless offer (e.g. a pilot) — describes what a buyer can start with. */
+  offer?: { name: string; description: string; url?: string };
   areaServed?: { "@type": "Country" | "Place"; name: string }[];
 }) {
   const url = localizedUrl(locale, path);
@@ -174,6 +181,43 @@ export function serviceSchema({
       serviceUrl: url,
       availableLanguage: ["es", "en", "pt"],
     },
+    ...(offer
+      ? {
+          offers: {
+            "@type": "Offer",
+            name: offer.name,
+            description: offer.description,
+            url: offer.url ?? url,
+            seller: { "@id": ORG_ID },
+          },
+        }
+      : {}),
+  };
+}
+
+/**
+ * HowTo for a short, ordered "how it works" flow. Google no longer shows HowTo
+ * rich results, but answer engines still read the ordered steps verbatim.
+ */
+export function howToSchema(
+  locale: string,
+  path: string,
+  name: string,
+  steps: { title: string; text: string }[]
+) {
+  const url = localizedUrl(locale, path);
+  return {
+    "@type": "HowTo",
+    "@id": `${url}#how-it-works`,
+    name,
+    inLanguage: lang(locale),
+    step: steps.map((s, i) => ({
+      "@type": "HowToStep",
+      position: i + 1,
+      name: s.title,
+      text: s.text,
+      url: `${url}#como-funciona`,
+    })),
   };
 }
 
