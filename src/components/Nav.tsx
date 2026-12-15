@@ -94,20 +94,18 @@ export default function Nav({
               preload
             />
           </Link>
-          <div className="nav-center">
-            <nav className="seg" aria-label={t("solutionsNav")}>
-              <Link href="/colegios" className={activePage === "colegios" ? "active" : ""} aria-current={activePage === "colegios" ? "page" : undefined}>{t("schools")}</Link>
-              <Link href="/empresas" className={activePage === "empresas" ? "active" : ""} aria-current={activePage === "empresas" ? "page" : undefined}>{t("business")}</Link>
-              <Link href="/salud" className={activePage === "salud" ? "active" : ""} aria-current={activePage === "salud" ? "page" : undefined}>{t("health")}</Link>
+          <nav className="seg" aria-label={t("solutionsNav")}>
+            <Link href="/colegios" className={activePage === "colegios" ? "active" : ""} aria-current={activePage === "colegios" ? "page" : undefined}>{t("schools")}</Link>
+            <Link href="/empresas" className={activePage === "empresas" ? "active" : ""} aria-current={activePage === "empresas" ? "page" : undefined}>{t("business")}</Link>
+            <Link href="/salud" className={activePage === "salud" ? "active" : ""} aria-current={activePage === "salud" ? "page" : undefined}>{t("health")}</Link>
+          </nav>
+          {sectionLinks.length > 0 && (
+            <nav className="nav-links" aria-label={t("sectionsNav")}>
+              {sectionLinks.map((l) => (
+                <a key={l.href} href={l.href}>{l.label}</a>
+              ))}
             </nav>
-            {sectionLinks.length > 0 && (
-              <nav className="nav-links" aria-label={t("sectionsNav")}>
-                {sectionLinks.map((l) => (
-                  <a key={l.href} href={l.href}>{l.label}</a>
-                ))}
-              </nav>
-            )}
-          </div>
+          )}
           <div className="nav-actions">
             <div
               ref={loginRef}

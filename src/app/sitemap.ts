@@ -1,5 +1,5 @@
 import { MetadataRoute } from 'next';
-import { locales, defaultLocale } from '@/i18n/config';
+import { locales, defaultLocale, type Locale } from '@/i18n/config';
 import { BLOG_POSTS } from '@/data/blog-posts';
 import { localizedUrl } from '@/lib/seo';
 
@@ -15,21 +15,23 @@ type Route = {
   priority: number;
   /** Overrides CONTENT_LAST_MODIFIED for pages whose copy changed on another date. */
   lastModified?: string;
+  /** Locale for x-default when the page's main audience isn't Spanish-speaking. */
+  xDefault?: Locale;
 };
 
 const ROUTES: Route[] = [
   { path: '', changeFrequency: 'monthly', priority: 1.0 },
   { path: 'colegios', changeFrequency: 'monthly', priority: 0.9 },
   { path: 'empresas', changeFrequency: 'monthly', priority: 0.9 },
-  { path: 'salud', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-12-14' },
+  { path: 'salud', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-12-14', xDefault: 'en' },
   { path: 'blog', changeFrequency: 'weekly', priority: 0.7 },
   { path: 'accesibilidad', changeFrequency: 'yearly', priority: 0.3 },
 ];
 
-function languagesFor(path: string) {
+function languagesFor(path: string, xDefault: Locale = defaultLocale) {
   return {
     ...Object.fromEntries(locales.map((l) => [l, localizedUrl(l, path)])),
-    'x-default': localizedUrl(defaultLocale, path),
+    'x-default': localizedUrl(xDefault, path),
   };
 }
 
@@ -40,7 +42,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(route.lastModified ?? CONTENT_LAST_MODIFIED),
       changeFrequency: route.changeFrequency,
       priority: route.priority,
-      alternates: { languages: languagesFor(route.path) },
+      alternates: { languages: languagesFor(route.path, route.xDefault) },
     }))
   );
 

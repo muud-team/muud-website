@@ -569,7 +569,8 @@
       "challenge": "The challenge",
       "howItWorks": "How it works",
       "pilot": "Pilot",
-      "contact": "Contact"
+      "contact": "Contact",
+      "faq": "FAQ"
     },
     "hero": {
       "eyebrow": "MÜUD Health",
@@ -909,6 +910,52 @@
         "Support throughout the pilot"
       ],
       "contactLabel": "Prefer email? Write to"
+    },
+    "faq": {
+      "eyebrow": "Frequently asked questions",
+      "title": "What clinics usually ask us",
+      "items": [
+        {
+          "question": "What is MÜUD Health?",
+          "answer": "MÜUD Health is a between-session visibility platform for U.S. behavioral health providers who treat adolescents. Adolescents complete a quick daily check-in and journal from their phone, and MÜUD organizes those check-ins into patterns, alerts and follow-up so clinicians start each session with context."
+        },
+        {
+          "question": "Who is MÜUD Health for?",
+          "answer": "Behavioral health clinics and therapists in the United States who treat adolescents and want to know what happens in the 167 hours a week their patients spend outside the session."
+        },
+        {
+          "question": "Does MÜUD replace therapy or the clinician?",
+          "answer": "No. MÜUD is not a diagnosis, a crisis service or therapy. It gives your team continuity between visits, and clinical decisions stay with your care team. If someone is in immediate danger, call 911 or the 988 Suicide & Crisis Lifeline."
+        },
+        {
+          "question": "What does the clinician see?",
+          "answer": "A clinician dashboard with how each patient is doing, alerts that point to changes worth a look, and how wellbeing evolves over time. MÜUD only reflects what adolescents choose to share."
+        },
+        {
+          "question": "Is MÜUD HIPAA compliant?",
+          "answer": "Yes. MÜUD is HIPAA, SOC 2 Type 2 and GDPR compliant. Its policies, controls and subprocessors are published in an open Trust Center at trust.inc/muud."
+        },
+        {
+          "question": "Can between-session care be billed?",
+          "answer": "It can be. Potentially eligible codes include 99484 (general behavioral health integration), G0323 (behavioral care management) and 99492 to 99494 for collaborative care models. Your practice bills the payer and MÜUD takes no billing risk. Eligibility depends on payer, provider type and documentation, and Medicaid coverage varies by state. This is not billing or legal advice."
+        },
+        {
+          "question": "How does the pilot work?",
+          "answer": "A focused 90-day pilot with up to 3 therapists and 30 adolescents and clear success criteria. It includes the clinician dashboard, alerts to your designated clinician, onboarding for patients and families, team training and support throughout. You measure engagement, signals and clinician feedback, then scale to more clinicians and patients on an annual plan."
+        },
+        {
+          "question": "Which languages does MÜUD support?",
+          "answer": "The adolescent experience and the clinician dashboard are available in English and Spanish."
+        },
+        {
+          "question": "Where is MÜUD already used?",
+          "answer": "MÜUD has more than 20,000 users in 7 countries (Chile, Brazil, Mexico, Argentina, Costa Rica, Spain and Switzerland), with an 85% renewal rate and more than 800 early alerts. It is now adapted for U.S. behavioral health providers."
+        },
+        {
+          "question": "How do I get started?",
+          "answer": "Schedule a demo, fill out the contact form on this page or write to melania@muud.app. We start by listening to how your clinic works today and define the pilot around what would make it worthwhile for your team."
+        }
+      ]
     }
   },
   "blog": {
@@ -1131,7 +1178,10 @@
         "name": "MÜUD Health",
         "serviceType": "Between-session visibility platform for adolescent behavioral health care",
         "description": "Daily check-ins and journaling for adolescents, organized into patterns, alerts and follow-up so clinicians start each session with context. Clinical decisions stay with the care team.",
-        "audience": "Behavioral health providers and therapists who treat adolescents in the United States"
+        "audience": "Behavioral health providers and therapists who treat adolescents in the United States",
+        "howToName": "How MÜUD Health works, from signal to action",
+        "offerName": "90-day MÜUD Health pilot",
+        "offerDescription": "Up to 3 therapists and 30 adolescents, with clinician dashboard, alerts, onboarding for patients and families, team training and support."
       }
     },
     "accessibility": {

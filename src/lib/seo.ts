@@ -23,20 +23,22 @@ export function localizedUrl(locale: string, path = ""): string {
 }
 
 /**
- * Canonical + full hreflang map for a page.
+ * Canonical + full hreflang map for a page. `xDefault` is the version served to
+ * searchers whose language we don't publish: Spanish for the LATAM pages,
+ * English for pages aimed at the U.S. (MÜUD Health).
  *
  * Metadata is merged *shallowly* between segments, so a page that sets
  * `alternates` replaces the layout's entirely — every page must emit the
  * complete map itself or it ships without hreflang.
  */
-export function alternatesFor(locale: string, path = "") {
+export function alternatesFor(locale: string, path = "", xDefault: Locale = defaultLocale) {
   return {
     canonical: localizedUrl(locale, path),
     languages: {
       ...Object.fromEntries(
         locales.map((l) => [HREFLANG[l], localizedUrl(l, path)])
       ),
-      "x-default": localizedUrl(defaultLocale, path),
+      "x-default": localizedUrl(xDefault, path),
     },
   };
 }

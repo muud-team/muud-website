@@ -7,8 +7,9 @@ import Footer from "@/components/Footer";
 import NewTabHint from "@/components/NewTabHint";
 import ContactForm from "@/components/ContactForm";
 import JsonLd from "@/components/JsonLd";
-import { alternatesFor, buildOpenGraph } from "@/lib/seo";
-import { breadcrumbSchema, graph, serviceSchema, webPageSchema } from "@/lib/structured-data";
+import { alternatesFor, buildOpenGraph, localizedUrl } from "@/lib/seo";
+import { markdownUrl } from "@/lib/markdown";
+import { breadcrumbSchema, faqSchema, graph, howToSchema, serviceSchema, webPageSchema } from "@/lib/structured-data";
 
 /**
  * MÜUD Health: the web version of the consultative sales deck for U.S.
@@ -26,6 +27,7 @@ type Titled = { title: string; text: string };
 type Impact = { who: string; effect: string };
 type Comparison = { aspect: string; today: string; with: string };
 type Framework = { name: string; text: string };
+type Faq = { question: string; answer: string };
 
 const QUESTION_ICONS = ["search", "calendar-check", "target", "trend"];
 const GAP_ICONS = ["eye-off", "alarm", "people", "docs"];
@@ -61,7 +63,12 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       description: t("ogDescription"),
       path: PATH,
     }),
-    alternates: alternatesFor(locale, PATH),
+    alternates: {
+      // The page is aimed at U.S. clinics, so English is the fallback language.
+      ...alternatesFor(locale, PATH, "en"),
+      // English plain-Markdown twin of this page, for agents and LLM crawlers.
+      types: { "text/markdown": markdownUrl("health") },
+    },
   };
 }
 
@@ -78,7 +85,7 @@ function Icon({ name, size = 44 }: { name: string; size?: number }) {
 function Heading({ title, highlight, tone }: { title: string; highlight: string; tone?: "coral" }) {
   return (
     <h2 className="hth-title">
-      {title}
+      {title}{" "}
       <br />
       <span className={tone ? `hth-mark ${tone}` : "hth-mark"}>{highlight}</span>
     </h2>
@@ -116,10 +123,27 @@ export default async function SaludPage({ params }: { params: Promise<{ locale: 
   const frameworks = t.raw("security.frameworks") as Framework[];
   const pilot = t.raw("pilot.steps") as Titled[];
   const includes = t.raw("cta.includes") as string[];
+  const faqItems = t.raw("faq.items") as Faq[];
+  const MOBILE_LINKS = [...NAV_LINKS.slice(0, 3), { href: "#faq", label: t("navLinks.faq") }, NAV_LINKS[3]];
 
   const breadcrumb = breadcrumbSchema(locale, tSchema("breadcrumbHome"), [
     { name: tSchema("health.name"), path: PATH },
   ]);
+
+  const service = serviceSchema({
+    locale,
+    path: PATH,
+    name: tSchema("health.name"),
+    serviceType: tSchema("health.serviceType"),
+    description: tSchema("health.description"),
+    audienceType: tSchema("health.audience"),
+    areaServed: [{ "@type": "Country", name: "United States" }],
+    offer: {
+      name: tSchema("health.offerName"),
+      description: tSchema("health.offerDescription"),
+      url: `${localizedUrl(locale, PATH)}#piloto`,
+    },
+  });
 
   const jsonLd = graph(
     webPageSchema({
@@ -128,23 +152,18 @@ export default async function SaludPage({ params }: { params: Promise<{ locale: 
       name: tMeta("title"),
       description: tMeta("description"),
       breadcrumbId: breadcrumb["@id"],
+      mainEntityId: service["@id"],
     }),
     breadcrumb,
-    serviceSchema({
-      locale,
-      path: PATH,
-      name: tSchema("health.name"),
-      serviceType: tSchema("health.serviceType"),
-      description: tSchema("health.description"),
-      audienceType: tSchema("health.audience"),
-      areaServed: [{ "@type": "Country", name: "United States" }],
-    })
+    service,
+    howToSchema(locale, PATH, tSchema("health.howToName"), flow),
+    faqSchema(locale, PATH, faqItems)
   );
 
   return (
     <>
       <JsonLd data={jsonLd} />
-      <Nav activePage="salud" sectionLinks={NAV_LINKS} />
+      <Nav activePage="salud" sectionLinks={NAV_LINKS} mobileLinks={MOBILE_LINKS} />
 
       <main id="top" tabIndex={-1} className="hth">
         {/* HERO */}
@@ -598,8 +617,26 @@ export default async function SaludPage({ params }: { params: Promise<{ locale: 
           </div>
         </section>
 
+        {/* FAQ: visible Q&A that mirrors the FAQPage schema, for answer engines */}
+        <section id="faq" className="sec sec-paper">
+          <div className="wrap">
+            <div className="sec-head center reveal">
+              <span className="eyebrow center">{t("faq.eyebrow")}</span>
+              <h2>{t("faq.title")}</h2>
+            </div>
+            <div className="faq">
+              {faqItems.map((item) => (
+                <details key={item.question} className="reveal">
+                  <summary>{item.question}</summary>
+                  <p>{item.answer}</p>
+                </details>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* CTA + FORM */}
-        <section id="contacto" className="sec sec-paper cta">
+        <section id="contacto" className="sec sec-cream cta">
           <div className="wrap">
             <div className="cta-card reveal">
               <div className="cta-blob" />

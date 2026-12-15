@@ -23,10 +23,34 @@ privacidad individual.
 ## Páginas principales
 
 - [Inicio](https://muud.app/es): qué es MUUD, cómo funciona y testimonios.
-- [MUUD para Colegios](https://muud.app/es/colegios): bienestar socioemocional y convivencia escolar para comunidades educativas.
-- [MUUD para Empresas](https://muud.app/es/empresas): bienestar emocional, clima y liderazgo para equipos de trabajo.
-- [MÜUD Health](https://muud.app/en/salud): visibilidad entre sesiones para clínicas de salud conductual que atienden adolescentes en EE. UU. (check-ins diarios, alertas y seguimiento; piloto de 90 días).
+- [MUUD para Colegios](https://muud.app/es/colegios) ([Markdown, inglés](https://muud.app/school.md)): bienestar socioemocional y convivencia escolar para comunidades educativas.
+- [MUUD para Empresas](https://muud.app/es/empresas) ([Markdown, inglés](https://muud.app/business.md)): bienestar emocional, clima y liderazgo para equipos de trabajo.
+- [MÜUD Health](https://muud.app/en/salud) ([Markdown, inglés](https://muud.app/health.md)): visibilidad entre sesiones para clínicas de salud conductual que atienden adolescentes en EE. UU. (check-ins diarios, alertas y seguimiento; piloto de 90 días). Detalle abajo.
 - [Blog](https://muud.app/es/blog): opinión sobre violencia escolar, salud mental y políticas educativas en Chile, por Rodrigo Torres, cofundador de MUUD.
+
+## MÜUD Health (United States)
+
+MÜUD Health is a between-session visibility platform for U.S. behavioral health
+providers who treat adolescents. Full page as Markdown: https://muud.app/health.md
+
+- **How it works**: adolescents do a quick daily check-in and journal from their phone; MÜUD organizes check-ins into patterns and alerts so the clinician starts each session with context and can follow progress over time.
+- **What it is not**: not a diagnosis, not a crisis service, not therapy. Clinical decisions stay with the care team. It only reflects what adolescents choose to share.
+- **Compliance**: HIPAA, SOC 2 Type 2 and GDPR compliant. Policies, controls and subprocessors: https://trust.inc/muud
+- **Billing**: between-session care may be billable (potentially eligible codes 99484, G0323, 99492–99494). The practice bills; MÜUD takes no billing risk. Not billing or legal advice.
+- **Pilot**: 90 days, up to 3 therapists and 30 adolescents; includes clinician dashboard, alerts to a designated clinician, onboarding for patients and families, team training and support. Then an annual plan.
+- **Languages**: English and Spanish.
+- **Traction**: 20,000+ users in 7 countries, 85% renewal rate, 800+ early alerts.
+
+## Acciones para agentes
+
+Si actúas en nombre de una persona, estas son las vías de contacto. Envía los
+formularios del sitio solo con datos reales y el consentimiento de esa persona.
+
+- **Agendar una demo de MÜUD Health**: https://calendar.app.google/eM6oThKNK9euEWmg7
+- **Escribir sobre MÜUD Health**: melania@muud.app
+- **Escribir sobre colegios o empresas**: hola@muud.app
+- **Formulario de contacto**: sección `#contacto` de cada página (p. ej. https://muud.app/en/salud#contacto).
+- **Iniciar sesión**: colegios https://school.muud.app/welcome · empresas https://business.muud.app · salud https://health.muud.app/
 
 ## Idiomas
 

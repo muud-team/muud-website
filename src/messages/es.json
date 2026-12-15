@@ -569,7 +569,8 @@
       "challenge": "El desafío",
       "howItWorks": "Cómo funciona",
       "pilot": "Piloto",
-      "contact": "Contacto"
+      "contact": "Contacto",
+      "faq": "Preguntas"
     },
     "hero": {
       "eyebrow": "MÜUD Health",
@@ -909,6 +910,52 @@
         "Acompañamiento durante todo el piloto"
       ],
       "contactLabel": "¿Prefieres escribirnos? Hazlo a"
+    },
+    "faq": {
+      "eyebrow": "Preguntas frecuentes",
+      "title": "Lo que suelen preguntarnos las clínicas",
+      "items": [
+        {
+          "question": "¿Qué es MÜUD Health?",
+          "answer": "MÜUD Health es una plataforma de visibilidad entre sesiones para prestadores de salud conductual en EE. UU. que atienden adolescentes. Los adolescentes hacen un check-in diario rápido y escriben en su journal desde el celular, y MÜUD organiza esos check-ins en patrones, alertas y seguimiento para que el clínico empiece cada sesión con contexto."
+        },
+        {
+          "question": "¿Para quién es MÜUD Health?",
+          "answer": "Para clínicas de salud conductual y terapeutas en Estados Unidos que atienden adolescentes y quieren saber qué pasa en las 167 horas semanales que sus pacientes viven fuera de la sesión."
+        },
+        {
+          "question": "¿MÜUD reemplaza la terapia o al clínico?",
+          "answer": "No. MÜUD no es un diagnóstico, un servicio de crisis ni terapia. Le da a tu equipo continuidad entre consultas, y las decisiones clínicas siguen en manos del equipo tratante. Si alguien está en peligro inmediato, llama al 911 o a la línea 988 de prevención del suicidio y crisis."
+        },
+        {
+          "question": "¿Qué ve el clínico?",
+          "answer": "Un panel con cómo está cada paciente, alertas que señalan cambios que vale la pena mirar y cómo evoluciona su bienestar en el tiempo. MÜUD solo refleja lo que los adolescentes eligen compartir."
+        },
+        {
+          "question": "¿MÜUD cumple con HIPAA?",
+          "answer": "Sí. MÜUD cumple con HIPAA, SOC 2 Tipo 2 y GDPR. Sus políticas, controles y subencargados están publicados en un Trust Center abierto en trust.inc/muud."
+        },
+        {
+          "question": "¿Se puede facturar el cuidado entre sesiones?",
+          "answer": "Puede ser. Entre los códigos potencialmente elegibles están 99484 (integración general de salud conductual), G0323 (gestión de cuidado conductual) y 99492 a 99494 para modelos de cuidado colaborativo. Tu clínica le factura al pagador y MÜUD no asume riesgo de facturación. La elegibilidad depende del pagador, el tipo de prestador y la documentación, y la cobertura de Medicaid varía según el estado. No constituye asesoría legal ni de facturación."
+        },
+        {
+          "question": "¿Cómo funciona el piloto?",
+          "answer": "Un piloto acotado de 90 días con hasta 3 terapeutas y 30 adolescentes, y criterios de éxito claros. Incluye el panel para clínicos, alertas al clínico que designes, onboarding para pacientes y familias, capacitación del equipo y acompañamiento durante todo el piloto. Se mide participación, señales y feedback de los clínicos, y luego se escala a más clínicos y pacientes con un plan anual."
+        },
+        {
+          "question": "¿En qué idiomas está MÜUD?",
+          "answer": "La experiencia del adolescente y el panel del clínico están disponibles en inglés y español."
+        },
+        {
+          "question": "¿Dónde se usa MÜUD hoy?",
+          "answer": "MÜUD tiene más de 20.000 usuarios en 7 países (Chile, Brasil, México, Argentina, Costa Rica, España y Suiza), con una tasa de renovación del 85% y más de 800 alertas tempranas. Ahora está adaptado para prestadores de salud conductual en EE. UU."
+        },
+        {
+          "question": "¿Cómo empiezo?",
+          "answer": "Agenda una demo, completa el formulario de contacto de esta página o escribe a melania@muud.app. Partimos escuchando cómo funciona hoy tu clínica y definimos el piloto en torno a lo que haría que valga la pena para tu equipo."
+        }
+      ]
     }
   },
   "blog": {
@@ -1149,7 +1196,10 @@
         "name": "MÜUD Health",
         "serviceType": "Plataforma de visibilidad entre sesiones para la atención de salud conductual de adolescentes",
         "description": "Check-ins diarios y journal para adolescentes, organizados en patrones, alertas y seguimiento para que el clínico empiece cada sesión con contexto. Las decisiones clínicas siguen en manos del equipo tratante.",
-        "audience": "Prestadores de salud conductual y terapeutas que atienden adolescentes en Estados Unidos"
+        "audience": "Prestadores de salud conductual y terapeutas que atienden adolescentes en Estados Unidos",
+        "howToName": "Cómo funciona MÜUD Health, de la señal a la acción",
+        "offerName": "Piloto de MÜUD Health de 90 días",
+        "offerDescription": "Hasta 3 terapeutas y 30 adolescentes, con panel para clínicos, alertas, onboarding para pacientes y familias, capacitación del equipo y acompañamiento."
       }
     },
     "accessibility": {

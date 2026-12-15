@@ -9,6 +9,7 @@ import ContactForm from "@/components/ContactForm";
 import JsonLd from "@/components/JsonLd";
 import { NewsSection, NewsletterSection } from "@/components/SharedSections";
 import { alternatesFor, buildOpenGraph } from "@/lib/seo";
+import { markdownUrl } from "@/lib/markdown";
 import { breadcrumbSchema, graph, serviceSchema, webPageSchema } from "@/lib/structured-data";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
@@ -24,7 +25,11 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       description: t("ogDescription"),
       path: "colegios",
     }),
-    alternates: alternatesFor(locale, 'colegios'),
+    alternates: {
+      ...alternatesFor(locale, 'colegios'),
+      // English plain-Markdown twin of this page, for agents and LLM crawlers.
+      types: { 'text/markdown': markdownUrl('school') },
+    },
   };
 }
 
